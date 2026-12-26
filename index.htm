@@ -6,12 +6,14 @@
 <style type="text/css">
 @media only screen and (max-width: 768px) {
   body { margin: 8px; }
-  table, tbody, tr, td {
+  table, tbody, tr, td, p, ul, li {
     display: block !important;
     width: 100% !important;
     height: auto !important;
     box-sizing: border-box;
     text-align: center !important;
+    padding-left: 0 !important;
+    margin-left: 0 !important;
   }
   table:first-of-type { display: table !important; width: 100% !important; }
   table:first-of-type tbody { display: table-row-group !important; }
@@ -21,11 +23,11 @@
     max-width: 100% !important;
     height: auto !important;
   }
-  p, td, font {
+  p, td, font, li {
     font-size: 17px !important;
     line-height: 1.5 !important;
   }
-  p {
+  td[valign="top"] p {
     text-align: left !important;
   }
 }
