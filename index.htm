@@ -5,7 +5,7 @@
 <style type="text/css">
 @media only screen and (max-width: 768px) {
   body { margin: 8px; text-align: center !important; }
-  table, tbody, tr, td, div, p, ul, li {
+  table, tbody, tr, td, div, p, ul, li, blockquote, [align="left"] {
     display: block !important;
     width: 100% !important;
     height: auto !important;
@@ -20,9 +20,9 @@
   table:first-of-type tbody { display: table-row-group !important; }
   table:first-of-type tr { display: table-row !important; }
   table:first-of-type td { display: table-cell !important; width: auto !important; vertical-align: middle !important; }
-  img {
+  img, img[align="left"] {
     float: none !important;
-    display: inline-block !important;
+    display: block !important;
     max-width: 100% !important;
     height: auto !important;
     margin: 4px auto !important;
@@ -33,6 +33,7 @@
   }
 }
 </style>
+
 
 
 
